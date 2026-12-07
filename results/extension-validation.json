@@ -1,0 +1,430 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/cohort.jsonl": "2cf8976955d1a7e498b5aa2a0c0729a0e08febbfa6b75b003532fa8c6de6d87a",
+  "results/extension-summary.json": "55a1bc7a5e63181ca3543c07269609b2daebec074b63713cc4ad71a3dd8f9b00",
+  "results/extension/seed0-T0.001778.jsonl": "da9fcde654694a8bdf33908d77938601f8248a3f2d8efc68813d146de65faa8a",
+  "results/extension/seed0-T0.009441.jsonl": "3364fb332d8c27bd5938c32b7ede524c133821bc6611077e3d1a97a2fc583811",
+  "results/extension/seed1-T0.001778.jsonl": "595a6fe2db96ed5c46b3b2b11f3265cf388332a6db76d0a53560f781819a28d9",
+  "results/extension/seed1-T0.009441.jsonl": "c4f06ec6166c8d56ac75e2a4c905d503d87f21fc2a60eb1f803f8535b4acff3d",
+  "results/extension/seed2-T0.001778.jsonl": "108d9ff73f9485bb71a17f9e01bf73d84c643af53ee8048d461592ba2c966db4",
+  "results/extension/seed2-T0.009441.jsonl": "103cbdc359fbe9be25b2bf41d8fadf8e7d7614b7ea1a1758d88f9ac2da85d2c1",
+  "results/extension/seed3-T0.001778.jsonl": "6a8e9427c08cac9f0dd737ed06720ba2365179b83a02905961fe4b4fbacd9ef4",
+  "results/extension/seed3-T0.009441.jsonl": "0e5d0fe874b6c5c52cae8b7c077aac86e25a1841c50aaa43716888896aea9561",
+  "results/extension/seed4-T0.001778.jsonl": "297f494a5d6f6174422c4855bbc5cf2930e91d2168ebb720e0862242e32f2944",
+  "results/extension/seed4-T0.009441.jsonl": "94d38eff0050597452e437ff8904204d19795a296d86f96464ad586fd5aefcb0"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "T300 seed0: rows are pairs 0..96 in order",
+   "ok": true,
+   "detail": "97 rows"
+  },
+  {
+   "name": "T300 seed0: case matches cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T300 seed0: seed and threshold fields",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T300 seed1: rows are pairs 0..96 in order",
+   "ok": true,
+   "detail": "97 rows"
+  },
+  {
+   "name": "T300 seed1: case matches cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T300 seed1: seed and threshold fields",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T300 seed2: rows are pairs 0..96 in order",
+   "ok": true,
+   "detail": "97 rows"
+  },
+  {
+   "name": "T300 seed2: case matches cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T300 seed2: seed and threshold fields",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T300 seed3: rows are pairs 0..96 in order",
+   "ok": true,
+   "detail": "97 rows"
+  },
+  {
+   "name": "T300 seed3: case matches cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T300 seed3: seed and threshold fields",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T300 seed4: rows are pairs 0..96 in order",
+   "ok": true,
+   "detail": "97 rows"
+  },
+  {
+   "name": "T300 seed4: case matches cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T300 seed4: seed and threshold fields",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T300: arm full identical across seeds (no donor input)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T300: arm empty_mean identical across seeds (no donor input)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T300: arm mean identical across seeds (no donor input)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T300: per-pair d within 1e-4 (97 pairs)",
+   "ok": true,
+   "detail": "n=97"
+  },
+  {
+   "name": "T300: mean d within 1e-6",
+   "ok": true,
+   "detail": "recomputed 0.253829, reported 0.253829"
+  },
+  {
+   "name": "T300: SD d within 1e-6",
+   "ok": true,
+   "detail": "0.127631"
+  },
+  {
+   "name": "T300: n_pairs",
+   "ok": true,
+   "detail": "97"
+  },
+  {
+   "name": "T300: n_nodes",
+   "ok": true,
+   "detail": "303"
+  },
+  {
+   "name": "T300: n_lemmas",
+   "ok": true,
+   "detail": "17"
+  },
+  {
+   "name": "T300: discordant pairs",
+   "ok": true,
+   "detail": "66"
+  },
+  {
+   "name": "T300: faithfulness mean within 1e-6",
+   "ok": true,
+   "detail": "0.899799"
+  },
+  {
+   "name": "T300: faithfulness donor_same within 1e-6",
+   "ok": true,
+   "detail": "0.927873"
+  },
+  {
+   "name": "T300: faithfulness donor_opposite within 1e-6",
+   "ok": true,
+   "detail": "0.674044"
+  },
+  {
+   "name": "T300: singular gap and count",
+   "ok": true,
+   "detail": "0.248091, n=55"
+  },
+  {
+   "name": "T300: plural gap and count",
+   "ok": true,
+   "detail": "0.261344, n=42"
+  },
+  {
+   "name": "T300: cluster-bootstrap CI within 0.01 of reported",
+   "ok": true,
+   "detail": "recomputed [0.2212, 0.2826], reported [0.2212, 0.2826]"
+  },
+  {
+   "name": "T1000 seed0: rows are pairs 0..96 in order",
+   "ok": true,
+   "detail": "97 rows"
+  },
+  {
+   "name": "T1000 seed0: case matches cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T1000 seed0: seed and threshold fields",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T1000 seed1: rows are pairs 0..96 in order",
+   "ok": true,
+   "detail": "97 rows"
+  },
+  {
+   "name": "T1000 seed1: case matches cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T1000 seed1: seed and threshold fields",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T1000 seed2: rows are pairs 0..96 in order",
+   "ok": true,
+   "detail": "97 rows"
+  },
+  {
+   "name": "T1000 seed2: case matches cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T1000 seed2: seed and threshold fields",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T1000 seed3: rows are pairs 0..96 in order",
+   "ok": true,
+   "detail": "97 rows"
+  },
+  {
+   "name": "T1000 seed3: case matches cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T1000 seed3: seed and threshold fields",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T1000 seed4: rows are pairs 0..96 in order",
+   "ok": true,
+   "detail": "97 rows"
+  },
+  {
+   "name": "T1000 seed4: case matches cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T1000 seed4: seed and threshold fields",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T1000: arm full identical across seeds (no donor input)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T1000: arm empty_mean identical across seeds (no donor input)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T1000: arm mean identical across seeds (no donor input)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T1000: per-pair d within 1e-4 (97 pairs)",
+   "ok": true,
+   "detail": "n=97"
+  },
+  {
+   "name": "T1000: mean d within 1e-6",
+   "ok": true,
+   "detail": "recomputed 0.091365, reported 0.091365"
+  },
+  {
+   "name": "T1000: SD d within 1e-6",
+   "ok": true,
+   "detail": "0.066904"
+  },
+  {
+   "name": "T1000: n_pairs",
+   "ok": true,
+   "detail": "97"
+  },
+  {
+   "name": "T1000: n_nodes",
+   "ok": true,
+   "detail": "1013"
+  },
+  {
+   "name": "T1000: n_lemmas",
+   "ok": true,
+   "detail": "17"
+  },
+  {
+   "name": "T1000: discordant pairs",
+   "ok": true,
+   "detail": "62"
+  },
+  {
+   "name": "T1000: faithfulness mean within 1e-6",
+   "ok": true,
+   "detail": "0.959854"
+  },
+  {
+   "name": "T1000: faithfulness donor_same within 1e-6",
+   "ok": true,
+   "detail": "0.973253"
+  },
+  {
+   "name": "T1000: faithfulness donor_opposite within 1e-6",
+   "ok": true,
+   "detail": "0.881888"
+  },
+  {
+   "name": "T1000: singular gap and count",
+   "ok": true,
+   "detail": "0.105820, n=55"
+  },
+  {
+   "name": "T1000: plural gap and count",
+   "ok": true,
+   "detail": "0.072435, n=42"
+  },
+  {
+   "name": "T1000: cluster-bootstrap CI within 0.01 of reported",
+   "ok": true,
+   "detail": "recomputed [0.0782, 0.1024], reported [0.0782, 0.1024]"
+  },
+  {
+   "name": "primary verdict matches",
+   "ok": true,
+   "detail": "target met"
+  },
+  {
+   "name": "discordant floor (>= 20) matches",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mechanism check matches",
+   "ok": true,
+   "detail": "0.0914 < 0.2538"
+  },
+  {
+   "name": "cohort rows all come from simple_test",
+   "ok": true,
+   "detail": "97 of 120"
+  },
+  {
+   "name": "cohort keeps simple_test order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort size at most 120",
+   "ok": true,
+   "detail": "97"
+  },
+  {
+   "name": "sealed files match results/freeze.json",
+   "ok": true,
+   "detail": "5 files"
+  },
+  {
+   "name": "10 receipts, all exit 0",
+   "ok": true,
+   "detail": "10 receipts"
+  },
+  {
+   "name": "receipt input hashes match current cohort and nodes files",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two rows in seed 2",
+   "rejected": true
+  },
+  {
+   "name": "score change +0.05 on one row",
+   "rejected": true
+  },
+  {
+   "name": "drop last cohort pair (membership change)",
+   "rejected": true
+  },
+  {
+   "name": "flip case label of pair 3",
+   "rejected": true
+  },
+  {
+   "name": "swap donor arms on pair 7",
+   "rejected": true
+  }
+ ],
+ "observations": [
+  {
+   "name": "cohort pairs whose exact strings also occur in simple_train",
+   "count": 90,
+   "of": 97
+  },
+  {
+   "name": "cohort pairs whose exact strings occur in simple_train rows 1 to 200 (discovery and dev slice)",
+   "count": 70,
+   "of": 97
+  },
+  {
+   "name": "unique pairs in simple_test",
+   "count": 85,
+   "of": 120
+  },
+  {
+   "name": "unique pairs in cohort",
+   "count": 69,
+   "of": 97
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.25382939767558876,
+  "ci95": [
+   0.22119630685147615,
+   0.28259868241641
+  ],
+  "sd_d": 0.1276313670150968,
+  "n_pairs": 97,
+  "discordant_pairs": 66,
+  "mean_d_1000": 0.09136454771106337
+ }
+}

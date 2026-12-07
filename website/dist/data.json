@@ -1,0 +1,2063 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "At a 303-node circuit, an opposite-number donor lowered faithfulness by 0.254 compared with a same-number donor, across 97 test pairs (95% interval 0.221 to 0.283).",
+   "display_values": [
+    "303",
+    "0.254",
+    "97",
+    "95",
+    "0.221",
+    "0.283"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Faithfulness at 303 nodes: 0.900 under mean ablation, 0.928 with a same-number donor, 0.674 with an opposite-number donor.",
+   "display_values": [
+    "303",
+    "0.900",
+    "0.928",
+    "0.674"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "At 1013 nodes the gap shrank to 0.091 (95% interval 0.078 to 0.102), as number leakage predicts.",
+   "display_values": [
+    "1013",
+    "0.091",
+    "95",
+    "0.078",
+    "0.102"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Mean ablation scored 0.960 at 1013 nodes; donors scored 0.973 (same number) and 0.882 (opposite number).",
+   "display_values": [
+    "0.960",
+    "1013",
+    "0.973",
+    "0.882"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "66 of 97 pairs were discordant, above the sealed floor of 20.",
+   "display_values": [
+    "66",
+    "97",
+    "20"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Gap by case at 303 nodes: singular 0.248 (55 pairs), plural 0.261 (42 pairs).",
+   "display_values": [
+    "303",
+    "0.248",
+    "55",
+    "0.261",
+    "42"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Baseline on 83 development pairs: mean-ablation faithfulness 0.736 at 98 nodes, 0.918 at 303 and 0.951 at 1013, within the tolerance set before running.",
+   "display_values": [
+    "83",
+    "0.736",
+    "98",
+    "0.918",
+    "303",
+    "0.951",
+    "1013"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "An independent validator recomputed every per-pair gap and rejected 5 of 5 planted corruptions; a clean rerun of 10 of 10 calls matched with a maximum difference of 0.0.",
+   "display_values": [
+    "5",
+    "10",
+    "0.0"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "97 of 120 test pairs survived the upstream length filter.",
+   "display_values": [
+    "97",
+    "120"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "The data is templated: 90 of 97 test pairs also appear word for word in the training file, 70 of 97 in the rows used for discovery and the development slice.",
+   "display_values": [
+    "90",
+    "97",
+    "70"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "The gap is measured over 17 noun-lemma clusters with 10000 bootstrap resamples.",
+   "display_values": [
+    "17",
+    "10000"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "i": 0,
+   "case": "singular",
+   "clean": "The lawyer goes",
+   "patch": "The lawyers go",
+   "303": {
+    "full": 0.879,
+    "mean": 0.735,
+    "donor_same": 0.607,
+    "donor_opposite": 0.553,
+    "d": 0.054
+   },
+   "1013": {
+    "full": 0.879,
+    "mean": 0.824,
+    "donor_same": 0.73,
+    "donor_opposite": 0.729,
+    "d": 0.001
+   }
+  },
+  {
+   "i": 1,
+   "case": "singular",
+   "clean": "The boy is",
+   "patch": "The boys are",
+   "303": {
+    "full": 1.63,
+    "mean": 1.513,
+    "donor_same": 1.586,
+    "donor_opposite": 1.095,
+    "d": 0.491
+   },
+   "1013": {
+    "full": 1.63,
+    "mean": 1.48,
+    "donor_same": 1.587,
+    "donor_opposite": 1.347,
+    "d": 0.24
+   }
+  },
+  {
+   "i": 2,
+   "case": "plural",
+   "clean": "The guys have",
+   "patch": "The guy has",
+   "303": {
+    "full": 0.79,
+    "mean": 0.374,
+    "donor_same": 0.471,
+    "donor_opposite": 0.14,
+    "d": 0.331
+   },
+   "1013": {
+    "full": 0.79,
+    "mean": 0.621,
+    "donor_same": 0.599,
+    "donor_opposite": 0.492,
+    "d": 0.108
+   }
+  },
+  {
+   "i": 3,
+   "case": "plural",
+   "clean": "The farmers are",
+   "patch": "The farmer is",
+   "303": {
+    "full": 0.879,
+    "mean": 0.765,
+    "donor_same": 0.875,
+    "donor_opposite": 0.487,
+    "d": 0.388
+   },
+   "1013": {
+    "full": 0.879,
+    "mean": 0.863,
+    "donor_same": 0.887,
+    "donor_opposite": 0.766,
+    "d": 0.122
+   }
+  },
+  {
+   "i": 4,
+   "case": "plural",
+   "clean": "The guys have",
+   "patch": "The guy has",
+   "303": {
+    "full": 0.79,
+    "mean": 0.374,
+    "donor_same": 0.372,
+    "donor_opposite": 0.194,
+    "d": 0.178
+   },
+   "1013": {
+    "full": 0.79,
+    "mean": 0.621,
+    "donor_same": 0.583,
+    "donor_opposite": 0.551,
+    "d": 0.032
+   }
+  },
+  {
+   "i": 5,
+   "case": "plural",
+   "clean": "The teachers do",
+   "patch": "The teacher does",
+   "303": {
+    "full": 0.676,
+    "mean": 0.683,
+    "donor_same": 0.758,
+    "donor_opposite": 0.576,
+    "d": 0.182
+   },
+   "1013": {
+    "full": 0.676,
+    "mean": 0.691,
+    "donor_same": 0.714,
+    "donor_opposite": 0.627,
+    "d": 0.087
+   }
+  },
+  {
+   "i": 6,
+   "case": "plural",
+   "clean": "The girls do",
+   "patch": "The girl does",
+   "303": {
+    "full": 0.905,
+    "mean": 0.696,
+    "donor_same": 0.72,
+    "donor_opposite": 0.509,
+    "d": 0.21
+   },
+   "1013": {
+    "full": 0.905,
+    "mean": 0.905,
+    "donor_same": 0.897,
+    "donor_opposite": 0.878,
+    "d": 0.019
+   }
+  },
+  {
+   "i": 7,
+   "case": "singular",
+   "clean": "The teacher is",
+   "patch": "The teachers are",
+   "303": {
+    "full": 1.508,
+    "mean": 1.461,
+    "donor_same": 1.513,
+    "donor_opposite": 1.046,
+    "d": 0.468
+   },
+   "1013": {
+    "full": 1.508,
+    "mean": 1.455,
+    "donor_same": 1.496,
+    "donor_opposite": 1.352,
+    "d": 0.144
+   }
+  },
+  {
+   "i": 8,
+   "case": "plural",
+   "clean": "The guys do",
+   "patch": "The guy does",
+   "303": {
+    "full": 0.745,
+    "mean": 0.479,
+    "donor_same": 0.709,
+    "donor_opposite": 0.287,
+    "d": 0.422
+   },
+   "1013": {
+    "full": 0.745,
+    "mean": 0.651,
+    "donor_same": 0.732,
+    "donor_opposite": 0.578,
+    "d": 0.154
+   }
+  },
+  {
+   "i": 9,
+   "case": "plural",
+   "clean": "The athletes go",
+   "patch": "The athlete goes",
+   "303": {
+    "full": 0.816,
+    "mean": 0.605,
+    "donor_same": 0.7,
+    "donor_opposite": 0.523,
+    "d": 0.177
+   },
+   "1013": {
+    "full": 0.816,
+    "mean": 0.744,
+    "donor_same": 0.737,
+    "donor_opposite": 0.746,
+    "d": -0.009
+   }
+  },
+  {
+   "i": 10,
+   "case": "singular",
+   "clean": "The farmer does",
+   "patch": "The farmers do",
+   "303": {
+    "full": 1.115,
+    "mean": 1.183,
+    "donor_same": 1.211,
+    "donor_opposite": 0.947,
+    "d": 0.265
+   },
+   "1013": {
+    "full": 1.115,
+    "mean": 1.15,
+    "donor_same": 1.168,
+    "donor_opposite": 1.048,
+    "d": 0.12
+   }
+  },
+  {
+   "i": 11,
+   "case": "singular",
+   "clean": "The friend goes",
+   "patch": "The friends go",
+   "303": {
+    "full": 0.75,
+    "mean": 0.929,
+    "donor_same": 0.767,
+    "donor_opposite": 0.595,
+    "d": 0.173
+   },
+   "1013": {
+    "full": 0.75,
+    "mean": 0.769,
+    "donor_same": 0.686,
+    "donor_opposite": 0.637,
+    "d": 0.049
+   }
+  },
+  {
+   "i": 12,
+   "case": "singular",
+   "clean": "The teacher is",
+   "patch": "The teachers are",
+   "303": {
+    "full": 1.508,
+    "mean": 1.461,
+    "donor_same": 1.582,
+    "donor_opposite": 1.157,
+    "d": 0.425
+   },
+   "1013": {
+    "full": 1.508,
+    "mean": 1.455,
+    "donor_same": 1.504,
+    "donor_opposite": 1.366,
+    "d": 0.138
+   }
+  },
+  {
+   "i": 13,
+   "case": "singular",
+   "clean": "The farmer does",
+   "patch": "The farmers do",
+   "303": {
+    "full": 1.115,
+    "mean": 1.183,
+    "donor_same": 1.155,
+    "donor_opposite": 0.974,
+    "d": 0.181
+   },
+   "1013": {
+    "full": 1.115,
+    "mean": 1.15,
+    "donor_same": 1.169,
+    "donor_opposite": 1.084,
+    "d": 0.086
+   }
+  },
+  {
+   "i": 14,
+   "case": "singular",
+   "clean": "The singer has",
+   "patch": "The singers have",
+   "303": {
+    "full": 1.335,
+    "mean": 1.123,
+    "donor_same": 1.083,
+    "donor_opposite": 0.912,
+    "d": 0.171
+   },
+   "1013": {
+    "full": 1.335,
+    "mean": 1.22,
+    "donor_same": 1.275,
+    "donor_opposite": 1.126,
+    "d": 0.149
+   }
+  },
+  {
+   "i": 15,
+   "case": "singular",
+   "clean": "The teacher has",
+   "patch": "The teachers have",
+   "303": {
+    "full": 1.304,
+    "mean": 1.3,
+    "donor_same": 1.261,
+    "donor_opposite": 1.047,
+    "d": 0.215
+   },
+   "1013": {
+    "full": 1.304,
+    "mean": 1.211,
+    "donor_same": 1.203,
+    "donor_opposite": 1.174,
+    "d": 0.029
+   }
+  },
+  {
+   "i": 16,
+   "case": "plural",
+   "clean": "The kids are",
+   "patch": "The kid is",
+   "303": {
+    "full": 0.739,
+    "mean": 0.613,
+    "donor_same": 0.616,
+    "donor_opposite": 0.28,
+    "d": 0.336
+   },
+   "1013": {
+    "full": 0.739,
+    "mean": 0.736,
+    "donor_same": 0.747,
+    "donor_opposite": 0.602,
+    "d": 0.145
+   }
+  },
+  {
+   "i": 17,
+   "case": "plural",
+   "clean": "The boys have",
+   "patch": "The boy has",
+   "303": {
+    "full": 0.922,
+    "mean": 0.593,
+    "donor_same": 0.754,
+    "donor_opposite": 0.443,
+    "d": 0.312
+   },
+   "1013": {
+    "full": 0.922,
+    "mean": 0.87,
+    "donor_same": 0.871,
+    "donor_opposite": 0.712,
+    "d": 0.159
+   }
+  },
+  {
+   "i": 18,
+   "case": "plural",
+   "clean": "The athletes have",
+   "patch": "The athlete has",
+   "303": {
+    "full": 0.886,
+    "mean": 0.681,
+    "donor_same": 0.826,
+    "donor_opposite": 0.524,
+    "d": 0.303
+   },
+   "1013": {
+    "full": 0.886,
+    "mean": 0.831,
+    "donor_same": 0.873,
+    "donor_opposite": 0.793,
+    "d": 0.08
+   }
+  },
+  {
+   "i": 19,
+   "case": "plural",
+   "clean": "The men have",
+   "patch": "The man has",
+   "303": {
+    "full": 0.705,
+    "mean": 0.604,
+    "donor_same": 0.674,
+    "donor_opposite": 0.364,
+    "d": 0.31
+   },
+   "1013": {
+    "full": 0.705,
+    "mean": 0.678,
+    "donor_same": 0.715,
+    "donor_opposite": 0.605,
+    "d": 0.11
+   }
+  },
+  {
+   "i": 20,
+   "case": "singular",
+   "clean": "The doctor has",
+   "patch": "The doctors have",
+   "303": {
+    "full": 1.373,
+    "mean": 1.364,
+    "donor_same": 1.305,
+    "donor_opposite": 1.035,
+    "d": 0.269
+   },
+   "1013": {
+    "full": 1.373,
+    "mean": 1.325,
+    "donor_same": 1.268,
+    "donor_opposite": 1.199,
+    "d": 0.069
+   }
+  },
+  {
+   "i": 21,
+   "case": "plural",
+   "clean": "The women go",
+   "patch": "The woman goes",
+   "303": {
+    "full": 0.345,
+    "mean": 0.286,
+    "donor_same": 0.328,
+    "donor_opposite": 0.229,
+    "d": 0.099
+   },
+   "1013": {
+    "full": 0.345,
+    "mean": 0.377,
+    "donor_same": 0.346,
+    "donor_opposite": 0.425,
+    "d": -0.08
+   }
+  },
+  {
+   "i": 22,
+   "case": "plural",
+   "clean": "The girls have",
+   "patch": "The girl has",
+   "303": {
+    "full": 0.965,
+    "mean": 0.746,
+    "donor_same": 0.884,
+    "donor_opposite": 0.606,
+    "d": 0.278
+   },
+   "1013": {
+    "full": 0.965,
+    "mean": 0.937,
+    "donor_same": 0.96,
+    "donor_opposite": 0.876,
+    "d": 0.084
+   }
+  },
+  {
+   "i": 23,
+   "case": "singular",
+   "clean": "The teacher is",
+   "patch": "The teachers are",
+   "303": {
+    "full": 1.508,
+    "mean": 1.461,
+    "donor_same": 1.534,
+    "donor_opposite": 1.086,
+    "d": 0.449
+   },
+   "1013": {
+    "full": 1.508,
+    "mean": 1.455,
+    "donor_same": 1.482,
+    "donor_opposite": 1.334,
+    "d": 0.148
+   }
+  },
+  {
+   "i": 24,
+   "case": "singular",
+   "clean": "The kid is",
+   "patch": "The kids are",
+   "303": {
+    "full": 1.564,
+    "mean": 1.525,
+    "donor_same": 1.653,
+    "donor_opposite": 1.231,
+    "d": 0.422
+   },
+   "1013": {
+    "full": 1.564,
+    "mean": 1.474,
+    "donor_same": 1.609,
+    "donor_opposite": 1.425,
+    "d": 0.184
+   }
+  },
+  {
+   "i": 25,
+   "case": "singular",
+   "clean": "The father goes",
+   "patch": "The fathers go",
+   "303": {
+    "full": 0.816,
+    "mean": 1.023,
+    "donor_same": 0.82,
+    "donor_opposite": 0.589,
+    "d": 0.23
+   },
+   "1013": {
+    "full": 0.816,
+    "mean": 0.913,
+    "donor_same": 0.837,
+    "donor_opposite": 0.784,
+    "d": 0.053
+   }
+  },
+  {
+   "i": 26,
+   "case": "plural",
+   "clean": "The fathers are",
+   "patch": "The father is",
+   "303": {
+    "full": 0.568,
+    "mean": 0.715,
+    "donor_same": 0.779,
+    "donor_opposite": 0.523,
+    "d": 0.256
+   },
+   "1013": {
+    "full": 0.568,
+    "mean": 0.686,
+    "donor_same": 0.715,
+    "donor_opposite": 0.662,
+    "d": 0.053
+   }
+  },
+  {
+   "i": 27,
+   "case": "singular",
+   "clean": "The poet is",
+   "patch": "The poets are",
+   "303": {
+    "full": 1.567,
+    "mean": 1.254,
+    "donor_same": 1.361,
+    "donor_opposite": 0.963,
+    "d": 0.397
+   },
+   "1013": {
+    "full": 1.567,
+    "mean": 1.31,
+    "donor_same": 1.422,
+    "donor_opposite": 1.245,
+    "d": 0.178
+   }
+  },
+  {
+   "i": 28,
+   "case": "singular",
+   "clean": "The boy goes",
+   "patch": "The boys go",
+   "303": {
+    "full": 0.814,
+    "mean": 0.959,
+    "donor_same": 0.814,
+    "donor_opposite": 0.667,
+    "d": 0.147
+   },
+   "1013": {
+    "full": 0.814,
+    "mean": 0.839,
+    "donor_same": 0.791,
+    "donor_opposite": 0.729,
+    "d": 0.062
+   }
+  },
+  {
+   "i": 29,
+   "case": "plural",
+   "clean": "The girls have",
+   "patch": "The girl has",
+   "303": {
+    "full": 0.965,
+    "mean": 0.746,
+    "donor_same": 0.853,
+    "donor_opposite": 0.565,
+    "d": 0.288
+   },
+   "1013": {
+    "full": 0.965,
+    "mean": 0.936,
+    "donor_same": 0.949,
+    "donor_opposite": 0.9,
+    "d": 0.049
+   }
+  },
+  {
+   "i": 30,
+   "case": "plural",
+   "clean": "The doctors are",
+   "patch": "The doctor is",
+   "303": {
+    "full": 0.84,
+    "mean": 0.721,
+    "donor_same": 0.944,
+    "donor_opposite": 0.608,
+    "d": 0.336
+   },
+   "1013": {
+    "full": 0.84,
+    "mean": 0.78,
+    "donor_same": 0.841,
+    "donor_opposite": 0.724,
+    "d": 0.117
+   }
+  },
+  {
+   "i": 31,
+   "case": "plural",
+   "clean": "The women go",
+   "patch": "The woman goes",
+   "303": {
+    "full": 0.345,
+    "mean": 0.286,
+    "donor_same": 0.334,
+    "donor_opposite": 0.021,
+    "d": 0.313
+   },
+   "1013": {
+    "full": 0.345,
+    "mean": 0.377,
+    "donor_same": 0.424,
+    "donor_opposite": 0.219,
+    "d": 0.205
+   }
+  },
+  {
+   "i": 32,
+   "case": "plural",
+   "clean": "The poets have",
+   "patch": "The poet has",
+   "303": {
+    "full": 0.932,
+    "mean": 0.87,
+    "donor_same": 0.927,
+    "donor_opposite": 0.586,
+    "d": 0.34
+   },
+   "1013": {
+    "full": 0.932,
+    "mean": 0.962,
+    "donor_same": 0.896,
+    "donor_opposite": 0.907,
+    "d": -0.011
+   }
+  },
+  {
+   "i": 33,
+   "case": "plural",
+   "clean": "The guys do",
+   "patch": "The guy does",
+   "303": {
+    "full": 0.745,
+    "mean": 0.479,
+    "donor_same": 0.468,
+    "donor_opposite": 0.242,
+    "d": 0.226
+   },
+   "1013": {
+    "full": 0.745,
+    "mean": 0.651,
+    "donor_same": 0.584,
+    "donor_opposite": 0.55,
+    "d": 0.034
+   }
+  },
+  {
+   "i": 34,
+   "case": "plural",
+   "clean": "The singers are",
+   "patch": "The singer is",
+   "303": {
+    "full": 0.852,
+    "mean": 0.738,
+    "donor_same": 0.848,
+    "donor_opposite": 0.491,
+    "d": 0.357
+   },
+   "1013": {
+    "full": 0.852,
+    "mean": 0.744,
+    "donor_same": 0.803,
+    "donor_opposite": 0.71,
+    "d": 0.094
+   }
+  },
+  {
+   "i": 35,
+   "case": "singular",
+   "clean": "The woman is",
+   "patch": "The women are",
+   "303": {
+    "full": 1.591,
+    "mean": 1.342,
+    "donor_same": 1.504,
+    "donor_opposite": 1.151,
+    "d": 0.353
+   },
+   "1013": {
+    "full": 1.591,
+    "mean": 1.43,
+    "donor_same": 1.554,
+    "donor_opposite": 1.343,
+    "d": 0.211
+   }
+  },
+  {
+   "i": 36,
+   "case": "singular",
+   "clean": "The boy has",
+   "patch": "The boys have",
+   "303": {
+    "full": 1.301,
+    "mean": 1.36,
+    "donor_same": 1.315,
+    "donor_opposite": 1.235,
+    "d": 0.08
+   },
+   "1013": {
+    "full": 1.301,
+    "mean": 1.282,
+    "donor_same": 1.297,
+    "donor_opposite": 1.287,
+    "d": 0.011
+   }
+  },
+  {
+   "i": 37,
+   "case": "singular",
+   "clean": "The man does",
+   "patch": "The men do",
+   "303": {
+    "full": 1.006,
+    "mean": 0.939,
+    "donor_same": 0.971,
+    "donor_opposite": 0.827,
+    "d": 0.143
+   },
+   "1013": {
+    "full": 1.006,
+    "mean": 0.995,
+    "donor_same": 1.007,
+    "donor_opposite": 0.975,
+    "d": 0.033
+   }
+  },
+  {
+   "i": 38,
+   "case": "singular",
+   "clean": "The farmer does",
+   "patch": "The farmers do",
+   "303": {
+    "full": 1.115,
+    "mean": 1.183,
+    "donor_same": 1.135,
+    "donor_opposite": 0.892,
+    "d": 0.242
+   },
+   "1013": {
+    "full": 1.115,
+    "mean": 1.15,
+    "donor_same": 1.177,
+    "donor_opposite": 1.034,
+    "d": 0.143
+   }
+  },
+  {
+   "i": 39,
+   "case": "plural",
+   "clean": "The women are",
+   "patch": "The woman is",
+   "303": {
+    "full": 0.596,
+    "mean": 0.432,
+    "donor_same": 0.602,
+    "donor_opposite": 0.192,
+    "d": 0.41
+   },
+   "1013": {
+    "full": 0.596,
+    "mean": 0.54,
+    "donor_same": 0.549,
+    "donor_opposite": 0.474,
+    "d": 0.075
+   }
+  },
+  {
+   "i": 40,
+   "case": "plural",
+   "clean": "The boys do",
+   "patch": "The boy does",
+   "303": {
+    "full": 0.915,
+    "mean": 0.651,
+    "donor_same": 0.722,
+    "donor_opposite": 0.429,
+    "d": 0.294
+   },
+   "1013": {
+    "full": 0.915,
+    "mean": 0.869,
+    "donor_same": 0.88,
+    "donor_opposite": 0.776,
+    "d": 0.104
+   }
+  },
+  {
+   "i": 41,
+   "case": "plural",
+   "clean": "The teachers have",
+   "patch": "The teacher has",
+   "303": {
+    "full": 0.736,
+    "mean": 0.694,
+    "donor_same": 0.804,
+    "donor_opposite": 0.571,
+    "d": 0.234
+   },
+   "1013": {
+    "full": 0.736,
+    "mean": 0.758,
+    "donor_same": 0.794,
+    "donor_opposite": 0.645,
+    "d": 0.148
+   }
+  },
+  {
+   "i": 42,
+   "case": "plural",
+   "clean": "The girls do",
+   "patch": "The girl does",
+   "303": {
+    "full": 0.905,
+    "mean": 0.696,
+    "donor_same": 0.701,
+    "donor_opposite": 0.581,
+    "d": 0.119
+   },
+   "1013": {
+    "full": 0.905,
+    "mean": 0.905,
+    "donor_same": 0.882,
+    "donor_opposite": 0.872,
+    "d": 0.01
+   }
+  },
+  {
+   "i": 43,
+   "case": "plural",
+   "clean": "The men go",
+   "patch": "The man goes",
+   "303": {
+    "full": 0.622,
+    "mean": 0.521,
+    "donor_same": 0.47,
+    "donor_opposite": 0.369,
+    "d": 0.101
+   },
+   "1013": {
+    "full": 0.622,
+    "mean": 0.583,
+    "donor_same": 0.488,
+    "donor_opposite": 0.528,
+    "d": -0.04
+   }
+  },
+  {
+   "i": 44,
+   "case": "singular",
+   "clean": "The lawyer has",
+   "patch": "The lawyers have",
+   "303": {
+    "full": 1.248,
+    "mean": 1.12,
+    "donor_same": 1.057,
+    "donor_opposite": 0.785,
+    "d": 0.272
+   },
+   "1013": {
+    "full": 1.248,
+    "mean": 1.209,
+    "donor_same": 1.17,
+    "donor_opposite": 1.094,
+    "d": 0.076
+   }
+  },
+  {
+   "i": 45,
+   "case": "singular",
+   "clean": "The father has",
+   "patch": "The fathers have",
+   "303": {
+    "full": 1.279,
+    "mean": 1.294,
+    "donor_same": 1.195,
+    "donor_opposite": 1.038,
+    "d": 0.156
+   },
+   "1013": {
+    "full": 1.279,
+    "mean": 1.269,
+    "donor_same": 1.297,
+    "donor_opposite": 1.188,
+    "d": 0.109
+   }
+  },
+  {
+   "i": 46,
+   "case": "singular",
+   "clean": "The lawyer is",
+   "patch": "The lawyers are",
+   "303": {
+    "full": 1.533,
+    "mean": 1.255,
+    "donor_same": 1.334,
+    "donor_opposite": 0.981,
+    "d": 0.353
+   },
+   "1013": {
+    "full": 1.533,
+    "mean": 1.415,
+    "donor_same": 1.459,
+    "donor_opposite": 1.301,
+    "d": 0.158
+   }
+  },
+  {
+   "i": 47,
+   "case": "singular",
+   "clean": "The doctor does",
+   "patch": "The doctors do",
+   "303": {
+    "full": 1.051,
+    "mean": 1.017,
+    "donor_same": 0.991,
+    "donor_opposite": 0.761,
+    "d": 0.229
+   },
+   "1013": {
+    "full": 1.051,
+    "mean": 1.043,
+    "donor_same": 0.994,
+    "donor_opposite": 0.938,
+    "d": 0.057
+   }
+  },
+  {
+   "i": 48,
+   "case": "singular",
+   "clean": "The mother does",
+   "patch": "The mothers do",
+   "303": {
+    "full": 1.027,
+    "mean": 0.947,
+    "donor_same": 0.981,
+    "donor_opposite": 0.727,
+    "d": 0.253
+   },
+   "1013": {
+    "full": 1.027,
+    "mean": 0.961,
+    "donor_same": 0.958,
+    "donor_opposite": 0.87,
+    "d": 0.088
+   }
+  },
+  {
+   "i": 49,
+   "case": "plural",
+   "clean": "The victims have",
+   "patch": "The victim has",
+   "303": {
+    "full": 0.725,
+    "mean": 0.558,
+    "donor_same": 0.61,
+    "donor_opposite": 0.246,
+    "d": 0.364
+   },
+   "1013": {
+    "full": 0.725,
+    "mean": 0.691,
+    "donor_same": 0.686,
+    "donor_opposite": 0.615,
+    "d": 0.071
+   }
+  },
+  {
+   "i": 50,
+   "case": "singular",
+   "clean": "The poet does",
+   "patch": "The poets do",
+   "303": {
+    "full": 1.02,
+    "mean": 0.788,
+    "donor_same": 0.929,
+    "donor_opposite": 0.616,
+    "d": 0.313
+   },
+   "1013": {
+    "full": 1.02,
+    "mean": 0.861,
+    "donor_same": 0.954,
+    "donor_opposite": 0.777,
+    "d": 0.177
+   }
+  },
+  {
+   "i": 51,
+   "case": "plural",
+   "clean": "The teachers have",
+   "patch": "The teacher has",
+   "303": {
+    "full": 0.736,
+    "mean": 0.694,
+    "donor_same": 0.782,
+    "donor_opposite": 0.533,
+    "d": 0.249
+   },
+   "1013": {
+    "full": 0.736,
+    "mean": 0.758,
+    "donor_same": 0.795,
+    "donor_opposite": 0.753,
+    "d": 0.042
+   }
+  },
+  {
+   "i": 52,
+   "case": "singular",
+   "clean": "The lawyer is",
+   "patch": "The lawyers are",
+   "303": {
+    "full": 1.533,
+    "mean": 1.255,
+    "donor_same": 1.405,
+    "donor_opposite": 0.898,
+    "d": 0.507
+   },
+   "1013": {
+    "full": 1.533,
+    "mean": 1.415,
+    "donor_same": 1.478,
+    "donor_opposite": 1.262,
+    "d": 0.216
+   }
+  },
+  {
+   "i": 53,
+   "case": "plural",
+   "clean": "The doctors go",
+   "patch": "The doctor goes",
+   "303": {
+    "full": 0.766,
+    "mean": 0.636,
+    "donor_same": 0.736,
+    "donor_opposite": 0.58,
+    "d": 0.156
+   },
+   "1013": {
+    "full": 0.766,
+    "mean": 0.731,
+    "donor_same": 0.719,
+    "donor_opposite": 0.694,
+    "d": 0.025
+   }
+  },
+  {
+   "i": 54,
+   "case": "singular",
+   "clean": "The kid does",
+   "patch": "The kids do",
+   "303": {
+    "full": 0.941,
+    "mean": 0.96,
+    "donor_same": 0.901,
+    "donor_opposite": 0.777,
+    "d": 0.124
+   },
+   "1013": {
+    "full": 0.941,
+    "mean": 0.913,
+    "donor_same": 0.928,
+    "donor_opposite": 0.894,
+    "d": 0.034
+   }
+  },
+  {
+   "i": 55,
+   "case": "plural",
+   "clean": "The athletes do",
+   "patch": "The athlete does",
+   "303": {
+    "full": 0.849,
+    "mean": 0.688,
+    "donor_same": 0.703,
+    "donor_opposite": 0.647,
+    "d": 0.056
+   },
+   "1013": {
+    "full": 0.849,
+    "mean": 0.797,
+    "donor_same": 0.778,
+    "donor_opposite": 0.789,
+    "d": -0.011
+   }
+  },
+  {
+   "i": 56,
+   "case": "singular",
+   "clean": "The lawyer is",
+   "patch": "The lawyers are",
+   "303": {
+    "full": 1.533,
+    "mean": 1.255,
+    "donor_same": 1.34,
+    "donor_opposite": 0.998,
+    "d": 0.342
+   },
+   "1013": {
+    "full": 1.533,
+    "mean": 1.415,
+    "donor_same": 1.462,
+    "donor_opposite": 1.341,
+    "d": 0.121
+   }
+  },
+  {
+   "i": 57,
+   "case": "singular",
+   "clean": "The singer has",
+   "patch": "The singers have",
+   "303": {
+    "full": 1.335,
+    "mean": 1.123,
+    "donor_same": 0.805,
+    "donor_opposite": 0.831,
+    "d": -0.026
+   },
+   "1013": {
+    "full": 1.335,
+    "mean": 1.22,
+    "donor_same": 1.196,
+    "donor_opposite": 1.105,
+    "d": 0.091
+   }
+  },
+  {
+   "i": 58,
+   "case": "plural",
+   "clean": "The poets are",
+   "patch": "The poet is",
+   "303": {
+    "full": 0.936,
+    "mean": 0.871,
+    "donor_same": 0.998,
+    "donor_opposite": 0.568,
+    "d": 0.43
+   },
+   "1013": {
+    "full": 0.936,
+    "mean": 0.947,
+    "donor_same": 1.0,
+    "donor_opposite": 0.769,
+    "d": 0.231
+   }
+  },
+  {
+   "i": 59,
+   "case": "plural",
+   "clean": "The athletes do",
+   "patch": "The athlete does",
+   "303": {
+    "full": 0.849,
+    "mean": 0.688,
+    "donor_same": 0.753,
+    "donor_opposite": 0.58,
+    "d": 0.173
+   },
+   "1013": {
+    "full": 0.849,
+    "mean": 0.797,
+    "donor_same": 0.797,
+    "donor_opposite": 0.769,
+    "d": 0.028
+   }
+  },
+  {
+   "i": 60,
+   "case": "plural",
+   "clean": "The friends do",
+   "patch": "The friend does",
+   "303": {
+    "full": 0.32,
+    "mean": 0.664,
+    "donor_same": 0.729,
+    "donor_opposite": 0.567,
+    "d": 0.163
+   },
+   "1013": {
+    "full": 0.32,
+    "mean": 0.477,
+    "donor_same": 0.446,
+    "donor_opposite": 0.414,
+    "d": 0.032
+   }
+  },
+  {
+   "i": 61,
+   "case": "singular",
+   "clean": "The victim has",
+   "patch": "The victims have",
+   "303": {
+    "full": 1.341,
+    "mean": 1.22,
+    "donor_same": 1.226,
+    "donor_opposite": 0.832,
+    "d": 0.394
+   },
+   "1013": {
+    "full": 1.341,
+    "mean": 1.296,
+    "donor_same": 1.325,
+    "donor_opposite": 1.195,
+    "d": 0.13
+   }
+  },
+  {
+   "i": 62,
+   "case": "singular",
+   "clean": "The teacher has",
+   "patch": "The teachers have",
+   "303": {
+    "full": 1.304,
+    "mean": 1.3,
+    "donor_same": 1.312,
+    "donor_opposite": 1.111,
+    "d": 0.201
+   },
+   "1013": {
+    "full": 1.304,
+    "mean": 1.211,
+    "donor_same": 1.247,
+    "donor_opposite": 1.192,
+    "d": 0.055
+   }
+  },
+  {
+   "i": 63,
+   "case": "singular",
+   "clean": "The athlete goes",
+   "patch": "The athletes go",
+   "303": {
+    "full": 0.93,
+    "mean": 0.837,
+    "donor_same": 0.754,
+    "donor_opposite": 0.633,
+    "d": 0.121
+   },
+   "1013": {
+    "full": 0.93,
+    "mean": 0.933,
+    "donor_same": 0.873,
+    "donor_opposite": 0.855,
+    "d": 0.019
+   }
+  },
+  {
+   "i": 64,
+   "case": "plural",
+   "clean": "The girls are",
+   "patch": "The girl is",
+   "303": {
+    "full": 0.923,
+    "mean": 0.723,
+    "donor_same": 0.809,
+    "donor_opposite": 0.557,
+    "d": 0.251
+   },
+   "1013": {
+    "full": 0.923,
+    "mean": 0.878,
+    "donor_same": 0.874,
+    "donor_opposite": 0.818,
+    "d": 0.056
+   }
+  },
+  {
+   "i": 65,
+   "case": "singular",
+   "clean": "The girl goes",
+   "patch": "The girls go",
+   "303": {
+    "full": 0.841,
+    "mean": 0.894,
+    "donor_same": 0.975,
+    "donor_opposite": 0.719,
+    "d": 0.256
+   },
+   "1013": {
+    "full": 0.841,
+    "mean": 0.871,
+    "donor_same": 0.89,
+    "donor_opposite": 0.823,
+    "d": 0.068
+   }
+  },
+  {
+   "i": 66,
+   "case": "singular",
+   "clean": "The athlete does",
+   "patch": "The athletes do",
+   "303": {
+    "full": 1.116,
+    "mean": 0.916,
+    "donor_same": 0.87,
+    "donor_opposite": 0.793,
+    "d": 0.077
+   },
+   "1013": {
+    "full": 1.116,
+    "mean": 1.01,
+    "donor_same": 1.029,
+    "donor_opposite": 0.979,
+    "d": 0.051
+   }
+  },
+  {
+   "i": 67,
+   "case": "singular",
+   "clean": "The singer goes",
+   "patch": "The singers go",
+   "303": {
+    "full": 0.883,
+    "mean": 0.706,
+    "donor_same": 0.47,
+    "donor_opposite": 0.549,
+    "d": -0.079
+   },
+   "1013": {
+    "full": 0.883,
+    "mean": 0.862,
+    "donor_same": 0.807,
+    "donor_opposite": 0.821,
+    "d": -0.014
+   }
+  },
+  {
+   "i": 68,
+   "case": "plural",
+   "clean": "The girls are",
+   "patch": "The girl is",
+   "303": {
+    "full": 0.923,
+    "mean": 0.723,
+    "donor_same": 0.83,
+    "donor_opposite": 0.444,
+    "d": 0.386
+   },
+   "1013": {
+    "full": 0.923,
+    "mean": 0.878,
+    "donor_same": 0.908,
+    "donor_opposite": 0.754,
+    "d": 0.154
+   }
+  },
+  {
+   "i": 69,
+   "case": "singular",
+   "clean": "The man does",
+   "patch": "The men do",
+   "303": {
+    "full": 1.006,
+    "mean": 0.939,
+    "donor_same": 1.026,
+    "donor_opposite": 0.708,
+    "d": 0.319
+   },
+   "1013": {
+    "full": 1.006,
+    "mean": 0.995,
+    "donor_same": 1.089,
+    "donor_opposite": 0.882,
+    "d": 0.207
+   }
+  },
+  {
+   "i": 70,
+   "case": "singular",
+   "clean": "The victim has",
+   "patch": "The victims have",
+   "303": {
+    "full": 1.341,
+    "mean": 1.22,
+    "donor_same": 1.267,
+    "donor_opposite": 0.819,
+    "d": 0.447
+   },
+   "1013": {
+    "full": 1.341,
+    "mean": 1.296,
+    "donor_same": 1.352,
+    "donor_opposite": 1.197,
+    "d": 0.154
+   }
+  },
+  {
+   "i": 71,
+   "case": "singular",
+   "clean": "The boy goes",
+   "patch": "The boys go",
+   "303": {
+    "full": 0.814,
+    "mean": 0.959,
+    "donor_same": 0.912,
+    "donor_opposite": 0.786,
+    "d": 0.126
+   },
+   "1013": {
+    "full": 0.814,
+    "mean": 0.839,
+    "donor_same": 0.818,
+    "donor_opposite": 0.802,
+    "d": 0.016
+   }
+  },
+  {
+   "i": 72,
+   "case": "singular",
+   "clean": "The boy does",
+   "patch": "The boys do",
+   "303": {
+    "full": 0.997,
+    "mean": 1.038,
+    "donor_same": 0.966,
+    "donor_opposite": 1.033,
+    "d": -0.067
+   },
+   "1013": {
+    "full": 0.997,
+    "mean": 0.961,
+    "donor_same": 0.983,
+    "donor_opposite": 0.975,
+    "d": 0.008
+   }
+  },
+  {
+   "i": 73,
+   "case": "singular",
+   "clean": "The woman has",
+   "patch": "The women have",
+   "303": {
+    "full": 1.295,
+    "mean": 1.182,
+    "donor_same": 1.255,
+    "donor_opposite": 0.884,
+    "d": 0.371
+   },
+   "1013": {
+    "full": 1.295,
+    "mean": 1.237,
+    "donor_same": 1.324,
+    "donor_opposite": 1.144,
+    "d": 0.18
+   }
+  },
+  {
+   "i": 74,
+   "case": "singular",
+   "clean": "The girl has",
+   "patch": "The girls have",
+   "303": {
+    "full": 1.26,
+    "mean": 1.234,
+    "donor_same": 1.321,
+    "donor_opposite": 0.97,
+    "d": 0.351
+   },
+   "1013": {
+    "full": 1.26,
+    "mean": 1.225,
+    "donor_same": 1.276,
+    "donor_opposite": 1.129,
+    "d": 0.146
+   }
+  },
+  {
+   "i": 75,
+   "case": "singular",
+   "clean": "The father goes",
+   "patch": "The fathers go",
+   "303": {
+    "full": 0.816,
+    "mean": 1.023,
+    "donor_same": 0.816,
+    "donor_opposite": 0.69,
+    "d": 0.126
+   },
+   "1013": {
+    "full": 0.816,
+    "mean": 0.913,
+    "donor_same": 0.875,
+    "donor_opposite": 0.794,
+    "d": 0.081
+   }
+  },
+  {
+   "i": 76,
+   "case": "singular",
+   "clean": "The poet does",
+   "patch": "The poets do",
+   "303": {
+    "full": 1.02,
+    "mean": 0.788,
+    "donor_same": 0.771,
+    "donor_opposite": 0.679,
+    "d": 0.091
+   },
+   "1013": {
+    "full": 1.02,
+    "mean": 0.861,
+    "donor_same": 0.859,
+    "donor_opposite": 0.816,
+    "d": 0.043
+   }
+  },
+  {
+   "i": 77,
+   "case": "singular",
+   "clean": "The friend does",
+   "patch": "The friends do",
+   "303": {
+    "full": 0.881,
+    "mean": 0.87,
+    "donor_same": 0.891,
+    "donor_opposite": 0.588,
+    "d": 0.304
+   },
+   "1013": {
+    "full": 0.881,
+    "mean": 0.865,
+    "donor_same": 0.883,
+    "donor_opposite": 0.726,
+    "d": 0.156
+   }
+  },
+  {
+   "i": 78,
+   "case": "singular",
+   "clean": "The poet has",
+   "patch": "The poets have",
+   "303": {
+    "full": 1.25,
+    "mean": 1.056,
+    "donor_same": 1.049,
+    "donor_opposite": 0.814,
+    "d": 0.234
+   },
+   "1013": {
+    "full": 1.25,
+    "mean": 1.088,
+    "donor_same": 1.075,
+    "donor_opposite": 1.031,
+    "d": 0.044
+   }
+  },
+  {
+   "i": 79,
+   "case": "singular",
+   "clean": "The teacher is",
+   "patch": "The teachers are",
+   "303": {
+    "full": 1.508,
+    "mean": 1.461,
+    "donor_same": 1.47,
+    "donor_opposite": 0.962,
+    "d": 0.508
+   },
+   "1013": {
+    "full": 1.508,
+    "mean": 1.455,
+    "donor_same": 1.51,
+    "donor_opposite": 1.305,
+    "d": 0.205
+   }
+  },
+  {
+   "i": 80,
+   "case": "singular",
+   "clean": "The doctor does",
+   "patch": "The doctors do",
+   "303": {
+    "full": 1.051,
+    "mean": 1.017,
+    "donor_same": 0.998,
+    "donor_opposite": 0.686,
+    "d": 0.312
+   },
+   "1013": {
+    "full": 1.051,
+    "mean": 1.043,
+    "donor_same": 1.003,
+    "donor_opposite": 0.918,
+    "d": 0.085
+   }
+  },
+  {
+   "i": 81,
+   "case": "singular",
+   "clean": "The woman goes",
+   "patch": "The women go",
+   "303": {
+    "full": 0.883,
+    "mean": 0.86,
+    "donor_same": 0.937,
+    "donor_opposite": 0.692,
+    "d": 0.245
+   },
+   "1013": {
+    "full": 0.883,
+    "mean": 0.898,
+    "donor_same": 0.973,
+    "donor_opposite": 0.843,
+    "d": 0.129
+   }
+  },
+  {
+   "i": 82,
+   "case": "plural",
+   "clean": "The doctors go",
+   "patch": "The doctor goes",
+   "303": {
+    "full": 0.766,
+    "mean": 0.636,
+    "donor_same": 0.719,
+    "donor_opposite": 0.571,
+    "d": 0.148
+   },
+   "1013": {
+    "full": 0.766,
+    "mean": 0.731,
+    "donor_same": 0.7,
+    "donor_opposite": 0.726,
+    "d": -0.026
+   }
+  },
+  {
+   "i": 83,
+   "case": "plural",
+   "clean": "The mothers do",
+   "patch": "The mother does",
+   "303": {
+    "full": 0.726,
+    "mean": 0.686,
+    "donor_same": 0.781,
+    "donor_opposite": 0.479,
+    "d": 0.302
+   },
+   "1013": {
+    "full": 0.726,
+    "mean": 0.68,
+    "donor_same": 0.71,
+    "donor_opposite": 0.657,
+    "d": 0.052
+   }
+  },
+  {
+   "i": 84,
+   "case": "singular",
+   "clean": "The singer does",
+   "patch": "The singers do",
+   "303": {
+    "full": 0.937,
+    "mean": 0.772,
+    "donor_same": 0.641,
+    "donor_opposite": 0.52,
+    "d": 0.121
+   },
+   "1013": {
+    "full": 0.937,
+    "mean": 0.915,
+    "donor_same": 0.918,
+    "donor_opposite": 0.819,
+    "d": 0.099
+   }
+  },
+  {
+   "i": 85,
+   "case": "plural",
+   "clean": "The women have",
+   "patch": "The woman has",
+   "303": {
+    "full": 0.499,
+    "mean": 0.372,
+    "donor_same": 0.5,
+    "donor_opposite": 0.349,
+    "d": 0.151
+   },
+   "1013": {
+    "full": 0.499,
+    "mean": 0.462,
+    "donor_same": 0.525,
+    "donor_opposite": 0.438,
+    "d": 0.087
+   }
+  },
+  {
+   "i": 86,
+   "case": "plural",
+   "clean": "The farmers do",
+   "patch": "The farmer does",
+   "303": {
+    "full": 0.895,
+    "mean": 0.797,
+    "donor_same": 0.816,
+    "donor_opposite": 0.662,
+    "d": 0.153
+   },
+   "1013": {
+    "full": 0.895,
+    "mean": 0.872,
+    "donor_same": 0.896,
+    "donor_opposite": 0.84,
+    "d": 0.056
+   }
+  },
+  {
+   "i": 87,
+   "case": "plural",
+   "clean": "The women have",
+   "patch": "The woman has",
+   "303": {
+    "full": 0.499,
+    "mean": 0.372,
+    "donor_same": 0.486,
+    "donor_opposite": 0.201,
+    "d": 0.285
+   },
+   "1013": {
+    "full": 0.499,
+    "mean": 0.462,
+    "donor_same": 0.476,
+    "donor_opposite": 0.391,
+    "d": 0.085
+   }
+  },
+  {
+   "i": 88,
+   "case": "singular",
+   "clean": "The athlete goes",
+   "patch": "The athletes go",
+   "303": {
+    "full": 0.93,
+    "mean": 0.837,
+    "donor_same": 0.71,
+    "donor_opposite": 0.643,
+    "d": 0.067
+   },
+   "1013": {
+    "full": 0.93,
+    "mean": 0.933,
+    "donor_same": 0.898,
+    "donor_opposite": 0.87,
+    "d": 0.028
+   }
+  },
+  {
+   "i": 89,
+   "case": "plural",
+   "clean": "The poets do",
+   "patch": "The poet does",
+   "303": {
+    "full": 0.798,
+    "mean": 0.808,
+    "donor_same": 0.788,
+    "donor_opposite": 0.515,
+    "d": 0.273
+   },
+   "1013": {
+    "full": 0.798,
+    "mean": 0.857,
+    "donor_same": 0.828,
+    "donor_opposite": 0.742,
+    "d": 0.086
+   }
+  },
+  {
+   "i": 90,
+   "case": "singular",
+   "clean": "The lawyer does",
+   "patch": "The lawyers do",
+   "303": {
+    "full": 1.004,
+    "mean": 0.808,
+    "donor_same": 0.827,
+    "donor_opposite": 0.633,
+    "d": 0.195
+   },
+   "1013": {
+    "full": 1.004,
+    "mean": 0.906,
+    "donor_same": 0.921,
+    "donor_opposite": 0.815,
+    "d": 0.106
+   }
+  },
+  {
+   "i": 91,
+   "case": "singular",
+   "clean": "The doctor is",
+   "patch": "The doctors are",
+   "303": {
+    "full": 1.646,
+    "mean": 1.568,
+    "donor_same": 1.601,
+    "donor_opposite": 1.259,
+    "d": 0.342
+   },
+   "1013": {
+    "full": 1.646,
+    "mean": 1.553,
+    "donor_same": 1.601,
+    "donor_opposite": 1.433,
+    "d": 0.168
+   }
+  },
+  {
+   "i": 92,
+   "case": "singular",
+   "clean": "The mother has",
+   "patch": "The mothers have",
+   "303": {
+    "full": 1.378,
+    "mean": 1.221,
+    "donor_same": 1.252,
+    "donor_opposite": 0.835,
+    "d": 0.417
+   },
+   "1013": {
+    "full": 1.378,
+    "mean": 1.265,
+    "donor_same": 1.282,
+    "donor_opposite": 1.091,
+    "d": 0.191
+   }
+  },
+  {
+   "i": 93,
+   "case": "plural",
+   "clean": "The boys are",
+   "patch": "The boy is",
+   "303": {
+    "full": 0.87,
+    "mean": 0.566,
+    "donor_same": 0.69,
+    "donor_opposite": 0.338,
+    "d": 0.352
+   },
+   "1013": {
+    "full": 0.87,
+    "mean": 0.833,
+    "donor_same": 0.815,
+    "donor_opposite": 0.713,
+    "d": 0.101
+   }
+  },
+  {
+   "i": 94,
+   "case": "singular",
+   "clean": "The guy does",
+   "patch": "The guys do",
+   "303": {
+    "full": 1.006,
+    "mean": 0.86,
+    "donor_same": 0.744,
+    "donor_opposite": 0.709,
+    "d": 0.034
+   },
+   "1013": {
+    "full": 1.006,
+    "mean": 0.934,
+    "donor_same": 0.954,
+    "donor_opposite": 0.846,
+    "d": 0.108
+   }
+  },
+  {
+   "i": 95,
+   "case": "plural",
+   "clean": "The kids are",
+   "patch": "The kid is",
+   "303": {
+    "full": 0.739,
+    "mean": 0.613,
+    "donor_same": 0.633,
+    "donor_opposite": 0.347,
+    "d": 0.286
+   },
+   "1013": {
+    "full": 0.739,
+    "mean": 0.736,
+    "donor_same": 0.777,
+    "donor_opposite": 0.651,
+    "d": 0.126
+   }
+  },
+  {
+   "i": 96,
+   "case": "singular",
+   "clean": "The girl has",
+   "patch": "The girls have",
+   "303": {
+    "full": 1.26,
+    "mean": 1.235,
+    "donor_same": 1.33,
+    "donor_opposite": 0.897,
+    "d": 0.433
+   },
+   "1013": {
+    "full": 1.26,
+    "mean": 1.225,
+    "donor_same": 1.287,
+    "donor_opposite": 1.101,
+    "d": 0.186
+   }
+  }
+ ],
+ "source": {
+  "summary_sha256": "55a1bc7a5e63181ca3543c07269609b2daebec074b63713cc4ad71a3dd8f9b00",
+  "cohort_sha256": "2cf8976955d1a7e498b5aa2a0c0729a0e08febbfa6b75b003532fa8c6de6d87a"
+ },
+ "data_sha256": "7f4f188277a3c8315ffa0b052de1c914f2defc0fb30fed51b5cdd410de9ce3b6"
+}

@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["sparse-feature-circuits-bench"],
+  "steps": [
+    {"name": "choose a test pair", "actions": [{"select": ["#case-select", "1"]}], "expect": [{"text": ["#pair-text", "The boy is"]}, {"text": ["#result", "0\\.491"]}]},
+    {"name": "switch to the larger circuit", "actions": [{"click": "input[name=size][value='1013']"}], "expect": [{"text": ["#result", "1013 nodes: 0\\.240"]}, {"text": ["#compare", "0\\.960"]}]},
+    {"name": "open methods and limits", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] li"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["light", "dark"],
+  "minTabStops": 8
+}

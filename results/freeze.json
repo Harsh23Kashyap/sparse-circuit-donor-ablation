@@ -1,0 +1,11 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T05:48:42+0530",
+ "files": {
+  "PROTOCOL.md": "b037c41a8a0a7d633ab6de404e1a999c24c56a6a5d2e66783588fd6bc320b2a8",
+  "environment/pyproject.toml": "740ea317c4d6a0b90ec0bec61e03f459a7b831bef34a45e0e648287571fcd200",
+  "environment/uv.lock": "2850607aa625c924211e682016d686111219198f4eb0249bfa1fe7bda6485d1d",
+  "src/donor_ablation.py": "eb9efe761f02b49d52b20e60443653b4d5b935ff37a416d2f93b4a9457a30ebf",
+  "tests/test_donor_ablation.py": "90b95b885bf86dc41353af58e2be5a903d8b9b4acfe60294d46b5849aa8843a2"
+ }
+}

@@ -1,0 +1,13 @@
+batch 1 of 9
+batch 2 of 9
+batch 3 of 9
+batch 4 of 9
+batch 5 of 9
+batch 6 of 9
+batch 7 of 9
+batch 8 of 9
+batch 9 of 9
+{"discovery_pairs": 90, "dev_pairs": 83}
+real 79.73
+user 54.83
+sys 19.30

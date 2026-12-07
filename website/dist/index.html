@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Sparse Feature Circuits: what the ablation values carry</title>
+  <meta name="description" content="A local rerun of the faithfulness test from Sparse Feature Circuits on subject-verb agreement, and a test of what happens when the ablation values carry a grammatical number.">
+  <script type="module" crossorigin src="/sparse-circuit-donor-ablation/assets/main-DbWJMJaS.js"></script>
+  <link rel="stylesheet" crossorigin href="/sparse-circuit-donor-ablation/assets/main-DRYFuiE7.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">An independent study of Sparse Feature Circuits (Marks, Rager, Michaud, Belinkov, Bau, Mueller, ICLR 2025)</p>
+  </header>
+  <main id="main">
+    <section class="opening" aria-labelledby="q">
+      <div class="opening-text">
+        <h1 id="q">When a circuit explains subject-verb agreement, does it matter what the rest of the model is replaced with?</h1>
+        <p class="lede">Sparse Feature Circuits finds a small set of sparse autoencoder features that explains a behaviour, then scores the set by switching every other feature off with its mean value. We reran that score on Pythia-70M-deduped and then changed one thing: the replacement values.</p>
+        <dl class="pair-list facts">
+          <dt>Paper's test, rerun here</dt>
+          <dd>Mean-ablation faithfulness <span class="fig">0.918</span> at 303 nodes on 83 development pairs, rising with circuit size as in the paper's Figure 3.</dd>
+          <dt>Same test, held-out pairs</dt>
+          <dd>Mean-ablation faithfulness <span class="fig">0.900</span> at 303 nodes on 97 test pairs.</dd>
+        </dl>
+        <p><a class="action" href="#bench">Open the case bench</a></p>
+      </div>
+      <figure class="saved-example" aria-labelledby="ex-cap">
+        <p class="ex-line"><span class="tag">sg</span> The lawyer <em class="verb">goes</em></p>
+        <p class="ex-line"><span class="tag">pl</span> The lawyers <em class="verb">go</em></p>
+        <figcaption id="ex-cap">One saved test pair. The model should prefer the verb that agrees with its subject; the circuit is scored by how much of that preference it keeps. Inspect it and the other test pairs in the bench below.</figcaption>
+      </figure>
+    </section>
+
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" class="error" hidden>
+      <p>The saved results could not be loaded. The page reads one data file next to it; if the file is missing or damaged nothing below can be drawn.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+
+    <div id="app" hidden>
+      <section class="block" aria-labelledby="paper-h">
+        <h2 id="paper-h">The paper: circuits made of interpretable features</h2>
+        <div class="prose">
+          <p>The paper asks whether a model's behaviour can be explained by a small causal graph whose nodes are human-readable features, rather than neurons or attention heads. It trains sparse autoencoders on each layer, so every activation splits into a few active features plus an error term. It scores each feature by its approximate effect on the behaviour, keeps the features above a threshold, and calls that set the circuit.</p>
+          <p>To test a circuit it measures faithfulness: the model runs with every feature outside the circuit set to its mean over the data, and the score is how much of the full model's preference for the correct verb survives, where a score of one keeps all of it and a score of zero keeps no more than an empty circuit.</p>
+        </div>
+        <h3>What we reproduced on the development slice</h3>
+        <ul class="plain" id="baseline-list"></ul>
+        <p class="note">Discovery ran on a plain-torch port of the paper's circuit code, because the upstream files read weight formats our rules do not allow. No test compares the port with upstream output.</p>
+      </section>
+
+      <section class="block" aria-labelledby="study-h">
+        <h2 id="study-h">Our test: mean ablation against number-carrying donors, 303 nodes</h2>
+        <div class="prose">
+          <p>A mean over singular and plural sentences carries no grammatical number. We replaced the off-circuit features with values taken from another sentence instead: once from a donor whose subject has the same number as the sentence being scored, once from a donor with the opposite number. If features outside the circuit still carry number, the opposite donor should hurt more.</p>
+        </div>
+        <dl class="pair-list results">
+          <dt><span class="tag mix">mix</span> Mean ablation, the paper's setup</dt><dd><span class="fig">0.900</span></dd>
+          <dt><span class="tag">same</span> Same-number donor</dt><dd><span class="fig">0.928</span></dd>
+          <dt><span class="tag opp">opp</span> Opposite-number donor</dt><dd><span class="fig accent">0.674</span></dd>
+        </dl>
+        <p>The gap between the two donors was <span class="fig">0.254</span> faithfulness units on average across 97 test pairs (95% interval 0.221 to 0.283, over 17 noun-lemma clusters). This is a difference in ablation setup: the paper's mean-ablation score is not contradicted, and it sits between the two donor scores. 66 of 97 pairs fell on opposite sides of the mean-ablation score, above the floor of 20 we set before running.</p>
+        <h3>The same test at 1013 nodes</h3>
+        <p>With a larger circuit fewer features are left outside it, so the gap should shrink. It did: <span class="fig">0.091</span> (95% interval 0.078 to 0.102). Mean ablation scored 0.960; donors scored 0.973 (same number) and 0.882 (opposite number).</p>
+      </section>
+
+      <section class="block bench" id="bench" aria-labelledby="bench-h" tabindex="-1">
+        <h2 id="bench-h">Case bench: one test pair, three ablation sources</h2>
+        <p class="note">Values for a single pair are in faithfulness units relative to the cohort: the arm's score minus the cohort's empty-circuit mean, divided by the cohort's full-minus-empty mean, averaged over five donor seeds. A pair with a strong preference can score above one.</p>
+        <div class="controls">
+          <label class="field">Test pair
+            <select id="case-select"></select>
+          </label>
+          <fieldset class="field">
+            <legend>Circuit size</legend>
+            <label class="radio"><input type="radio" name="size" value="303" checked> 303 nodes</label>
+            <label class="radio"><input type="radio" name="size" value="1013"> 1013 nodes</label>
+          </fieldset>
+        </div>
+        <div class="bench-grid">
+          <div class="panel" aria-live="polite">
+            <p class="pair" id="pair-text"></p>
+            <div id="bars" class="bars"></div>
+            <p id="result" class="result"></p>
+            <p id="compare" class="compare"></p>
+          </div>
+          <div class="panel">
+            <h3 id="strip-h">Donor gap for every test pair</h3>
+            <div class="scroll-region" role="region" aria-labelledby="strip-h" tabindex="0">
+              <svg id="strip" role="img" aria-labelledby="strip-desc" viewBox="0 0 640 120" preserveAspectRatio="none"></svg>
+            </div>
+            <p id="strip-desc" class="note"></p>
+            <div class="playrow">
+              <button id="play" type="button">Step through</button>
+              <button id="pause" type="button">Pause</button>
+              <span id="playstate" class="note">paused</span>
+            </div>
+          </div>
+        </div>
+        <div class="exportrow">
+          <button id="export" type="button" class="primary">Download this pair as JSON</button>
+          <p class="note">The file carries the data hash and claim ids. <code>tools/check_export.py</code> checks it against the bundled data.</p>
+        </div>
+      </section>
+
+      <details class="block">
+        <summary>Methods and limits</summary>
+        <ul class="plain">
+          <li>Model Pythia-70M-deduped, subject-verb agreement on simple sentences only. The paper averages four sentence structures and also studies a larger model.</li>
+          <li>97 of 120 test pairs survived the upstream length filter.</li>
+          <li>The data is templated: 90 of 97 test pairs also appear word for word in the training file, and 70 of 97 in the rows used for discovery and the development slice. The evaluation is not on unseen strings.</li>
+          <li>The interval is a cluster bootstrap over 17 noun lemmas with 10000 resamples; a different lemma set could move it.</li>
+          <li>Node counts include error nodes, so they are not the paper's feature-node counts.</li>
+          <li>The gap shows that off-circuit features carry number information that a mean hides. It does not show which features carry it.</li>
+        </ul>
+      </details>
+      <details class="block">
+        <summary>Evidence and checks</summary>
+        <ul class="plain">
+          <li>An independent validator recomputed every per-pair gap and rejected 5 of 5 planted corruptions.</li>
+          <li>A clean rerun of 10 of 10 calls matched with a maximum difference of 0.0.</li>
+          <li id="hash-line"></li>
+        </ul>
+      </details>
+      <details class="block">
+        <summary>Sources and licenses</summary>
+        <ul class="plain">
+          <li>Paper: Marks, Rager, Michaud, Belinkov, Bau, Mueller, "Sparse Feature Circuits", ICLR 2025, <a href="https://arxiv.org/abs/2403.19647">arXiv 2403.19647</a>.</li>
+          <li>Code and agreement data: <a href="https://github.com/saprmarks/feature-circuits">saprmarks/feature-circuits</a>, MIT.</li>
+          <li>Sparse autoencoders: <a href="https://huggingface.co/saprmarks/pythia-70m-deduped-saes">saprmarks/pythia-70m-deduped-saes</a>, MIT, converted to safetensors locally.</li>
+          <li>Model: <a href="https://huggingface.co/EleutherAI/pythia-70m-deduped">EleutherAI/pythia-70m-deduped</a>, Apache-2.0.</li>
+          <li>Design review used the Unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+        </ul>
+      </details>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Sparse Feature Circuits (Marks et al., ICLR 2025); not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/sparse-circuit-donor-ablation">Source and supplied research evidence</a></p></body>
+</html>

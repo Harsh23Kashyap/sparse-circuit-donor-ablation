@@ -1,0 +1,11 @@
+{"time": "2026-12-02T07:23:56+05:30", "step": "cohort", "rows_in": 120, "kept": 97}
+{"time": "2026-12-02T07:24:05+05:30", "step": "arm-run", "threshold": 0.009441, "seed": 0, "returncode": 0, "seconds": 9.18, "out": "results/extension/seed0-T0.009441.jsonl"}
+{"time": "2026-12-02T07:24:09+05:30", "step": "arm-run", "threshold": 0.009441, "seed": 1, "returncode": 0, "seconds": 4.73, "out": "results/extension/seed1-T0.009441.jsonl"}
+{"time": "2026-12-02T07:24:16+05:30", "step": "arm-run", "threshold": 0.009441, "seed": 2, "returncode": 0, "seconds": 6.233, "out": "results/extension/seed2-T0.009441.jsonl"}
+{"time": "2026-12-02T07:24:22+05:30", "step": "arm-run", "threshold": 0.009441, "seed": 3, "returncode": 0, "seconds": 5.999, "out": "results/extension/seed3-T0.009441.jsonl"}
+{"time": "2026-12-02T07:24:29+05:30", "step": "arm-run", "threshold": 0.009441, "seed": 4, "returncode": 0, "seconds": 6.768, "out": "results/extension/seed4-T0.009441.jsonl"}
+{"time": "2026-12-02T07:24:35+05:30", "step": "arm-run", "threshold": 0.001778, "seed": 0, "returncode": 0, "seconds": 6.592, "out": "results/extension/seed0-T0.001778.jsonl"}
+{"time": "2026-12-02T07:24:42+05:30", "step": "arm-run", "threshold": 0.001778, "seed": 1, "returncode": 0, "seconds": 7.362, "out": "results/extension/seed1-T0.001778.jsonl"}
+{"time": "2026-12-02T07:24:49+05:30", "step": "arm-run", "threshold": 0.001778, "seed": 2, "returncode": 0, "seconds": 6.082, "out": "results/extension/seed2-T0.001778.jsonl"}
+{"time": "2026-12-02T07:24:53+05:30", "step": "arm-run", "threshold": 0.001778, "seed": 3, "returncode": 0, "seconds": 4.559, "out": "results/extension/seed3-T0.001778.jsonl"}
+{"time": "2026-12-02T07:24:58+05:30", "step": "arm-run", "threshold": 0.001778, "seed": 4, "returncode": 0, "seconds": 5.132, "out": "results/extension/seed4-T0.001778.jsonl"}

@@ -1,0 +1,18 @@
+[project]
+name = "sfc-env"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "datasets==2.21.0",
+    "einops==0.8.0",
+    "nnsight==0.3.7",
+    "numpy==1.26.4",
+    "pandas==2.2.3",
+    "pytest==8.3.4",
+    "safetensors==0.4.5",
+    "scipy==1.14.1",
+    "torch==2.4.1",
+    "tqdm==4.67.1",
+    "transformers==4.46.3",
+    "zstandard==0.23.0",
+]

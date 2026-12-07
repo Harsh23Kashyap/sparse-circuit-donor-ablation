@@ -1,0 +1,9 @@
+{
+ "slug": "sparse-circuit-donor-ablation",
+ "institution": "Boston University",
+ "area": "interpretability: sparse feature circuits",
+ "accent": "#008e99",
+ "type_pairing": "Baskerville headings / Avenir Next text and controls / Menlo figures",
+ "archetype": "bench split: question and paper, our ablation test, one case bench",
+ "signature": "number tag: each ablation source carries a small sg or pl tag beside its bar"
+}

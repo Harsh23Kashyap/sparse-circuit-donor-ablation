@@ -1,0 +1,123 @@
+{
+ "paper": {
+  "title": "Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models",
+  "version": "arXiv 2403.19647v3 (27 Mar 2025), ICLR 2025",
+  "url": "https://arxiv.org/abs/2403.19647",
+  "pdf_sha256": "3c29685e89b0e24d24026a565b7ce474d75522b0c5f14a983d645cb548cd3ac6"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "2 Formulation",
+  "3.1 Method",
+  "3.2 Discovering and evaluating sparse feature circuits for subject-verb agreement",
+  "3.3 Case study: agreement across a relative clause",
+  "7 Conclusion",
+  "8 Limitations",
+  "A Methodological details for feature circuit discovery",
+  "B Details on sparse autoencoders (B.1, B.2)",
+  "C.1 Subject-verb agreement circuits",
+  "H Quality of linear approximations of indirect effects"
+ ],
+ "pages_total": 36,
+ "pages_read": 15,
+ "pages_skimmed": 21,
+ "pages_read_list": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  10,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  36
+ ],
+ "figures_total": 25,
+ "figures_inspected": [
+  "Figure 1 (text)",
+  "Figure 2 (text)",
+  "Table 1 (image, page 5)",
+  "Figure 3 (image, page 5)",
+  "Figure 4 (text)",
+  "Figure 6 (text)",
+  "Tables 3 to 6 (text)",
+  "Figure 7 (caption only)",
+  "Figure 25 (caption and axis text)"
+ ],
+ "code": {
+  "repo": "https://github.com/saprmarks/feature-circuits",
+  "commit": "7fbd82b895ae16294f4e6fc7bfc675d1d680d659",
+  "license": "MIT",
+  "files_read": [
+   {
+    "path": "README.md",
+    "lines": 150
+   },
+   {
+    "path": "requirements.txt",
+    "lines": 15
+   },
+   {
+    "path": "scripts/get_circuit.sh",
+    "lines": 15
+   },
+   {
+    "path": "scripts/evaluate_circuit.sh",
+    "lines": 21
+   },
+   {
+    "path": "circuit.py (lines 19-80 and 340-470)",
+    "lines": 190
+   },
+   {
+    "path": "ablation.py (lines 70-235)",
+    "lines": 165
+   },
+   {
+    "path": "LICENSE",
+    "lines": 5
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "Section 4 SHIFT and Bias in Bios (pages 6 to 8)",
+   "reason": "not the reproduced result; skimmed"
+  },
+  {
+   "path": "Section 5 unsupervised clusters (pages 9 to 10)",
+   "reason": "not the reproduced result; skimmed"
+  },
+  {
+   "path": "References (pages 11 to 18)",
+   "reason": "skimmed"
+  },
+  {
+   "path": "Appendices D to G (pages 26 to 35)",
+   "reason": "sample features, classifier, human ratings, clustering; skimmed"
+  },
+  {
+   "path": "attribution.py, activation_utils.py, dictionary_loading_utils.py, loading_utils.py",
+   "reason": "called by the reproduced path but not read at express depth"
+  },
+  {
+   "path": "experiments/faithfulness.ipynb",
+   "reason": "threshold sweep notebook; not opened"
+  }
+ ],
+ "open_questions": [
+  "Figure 3 gives curves only; the exact Pythia-70M faithfulness values per node count are not tabulated in the paper, so a baseline comparison must read values off the figure or the faithfulness notebook.",
+  "Which node thresholds produced the Figure 3 sweep is not stated in the text read.",
+  "scripts/evaluate_circuit.sh passes --num_examples and --dict_id, which ablation.py does not define (it defines --examples), and passes <data>.json while ablation.py adds .json again; the script likely fails as written (found by reading, not run).",
+  "The dictionary_learning submodule is declared in .gitmodules but no gitlink is pinned in the tree at this commit, so the SAE library version used for the paper is unknown; PyPI dictionary-learning 0.1.0 is a candidate.",
+  "Whether nnsight<0.4 installs and runs on CPU under the available Python versions is untested."
+ ]
+}

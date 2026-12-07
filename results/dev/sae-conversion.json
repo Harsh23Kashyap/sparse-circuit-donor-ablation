@@ -1,0 +1,690 @@
+{
+ "source": "https://huggingface.co/saprmarks/pythia-70m-deduped-saes/resolve/50a434461d36ed78d1b0b901944e6edc829f1dce/dictionaries_pythia-70m-deduped_10.zip",
+ "converted": [
+  {
+   "member": "dictionaries/pythia-70m-deduped/attn_out_layer0/10_32768/ae.pt",
+   "pickle_sha256": "ba6cf42d1764a1b279ed7f35b782e88574cd666fe3f92c5f435e151151e03300",
+   "submodule": "attn_0",
+   "safetensors": "attn_0.safetensors",
+   "safetensors_sha256": "e9db151fec43c0b672b08209d237ec7d0b11cb0f4315dab7871cb37456d6e20b",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/mlp_out_layer0/10_32768/ae.pt",
+   "pickle_sha256": "17b55aebfb89cb5e9a0c9ab208515d1aad5bdfddfc09c76b31d8033d39d687d6",
+   "submodule": "mlp_0",
+   "safetensors": "mlp_0.safetensors",
+   "safetensors_sha256": "1d268b3d47346a2d8f5cf7688bfa93c6676da4bd17d183093fd2ee25782a2e15",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/resid_out_layer0/10_32768/ae.pt",
+   "pickle_sha256": "c5778b108ca612e73fd9979bd0818303059277817cd14ed9c7eab17316865d4a",
+   "submodule": "resid_0",
+   "safetensors": "resid_0.safetensors",
+   "safetensors_sha256": "67b141bc1b6e229fe765d46d1798297e67490ef9e2d8f0f46265c3b052bd481d",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/attn_out_layer1/10_32768/ae.pt",
+   "pickle_sha256": "8acd6efffe36c13fab8c0022b20af03b2d9a2c717c0b2058cd01dccd128f5711",
+   "submodule": "attn_1",
+   "safetensors": "attn_1.safetensors",
+   "safetensors_sha256": "05d2d73babfd6444bf8b4c1877903be4c8c1268c451a116908c438dccc86349b",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/mlp_out_layer1/10_32768/ae.pt",
+   "pickle_sha256": "c599936e5f48cf3b93659c1109924d9999c25adc9367e022b7488f0d90da07ce",
+   "submodule": "mlp_1",
+   "safetensors": "mlp_1.safetensors",
+   "safetensors_sha256": "4d74f071da6f2217aaf7d04c3223815639d7473fccc41901e7a8eb754fd95133",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/resid_out_layer1/10_32768/ae.pt",
+   "pickle_sha256": "11220afb2caca4ec8be0a9047031f3cd07a5d3d10b88154f6926d3a655d615f1",
+   "submodule": "resid_1",
+   "safetensors": "resid_1.safetensors",
+   "safetensors_sha256": "f0d493520bdfb02e7bd325f34bd3d13443d34fb90cced8bcd8f885f7e11d6e85",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/attn_out_layer2/10_32768/ae.pt",
+   "pickle_sha256": "6a77698ab6ddb3509ab08b3468599b0e6d7b5465bc611954755023f8ce9c6940",
+   "submodule": "attn_2",
+   "safetensors": "attn_2.safetensors",
+   "safetensors_sha256": "c4f8dbf93631851d6dd9ba6456caa8c58a74a947ecb02360e1193e3bdc8c618f",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/mlp_out_layer2/10_32768/ae.pt",
+   "pickle_sha256": "1bce79240c512e407f70072ff77e6e0aed29045f6b2a55c5254aa2df78199114",
+   "submodule": "mlp_2",
+   "safetensors": "mlp_2.safetensors",
+   "safetensors_sha256": "2797b61b168d11ec2fb18cf6b878286b6fbaf486ea61884b5f7d293ad9000b51",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/resid_out_layer2/10_32768/ae.pt",
+   "pickle_sha256": "5cc20e87a3f16f7fce3443f8bce29cd6b9b4679422fdb0cc9691f966a6ca3525",
+   "submodule": "resid_2",
+   "safetensors": "resid_2.safetensors",
+   "safetensors_sha256": "5324473eb0353cddc16f7e61f9ad08de03d10fd4e71a435d7cc7c8805b8397f9",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/attn_out_layer3/10_32768/ae.pt",
+   "pickle_sha256": "595e81c0d50d5bea5e07f06e33f9fbe61260e75dd4bfa522eed39780bcdaa082",
+   "submodule": "attn_3",
+   "safetensors": "attn_3.safetensors",
+   "safetensors_sha256": "a57b033b23aa62f58e70dd96bf19d17f616ddf8dc29d50ed2238c53aef7ad105",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/mlp_out_layer3/10_32768/ae.pt",
+   "pickle_sha256": "a912120259d0f5961e248db32294e01f2ddb7cb1396ce3ef28fc2b16ea84dd6f",
+   "submodule": "mlp_3",
+   "safetensors": "mlp_3.safetensors",
+   "safetensors_sha256": "9af7ec8a45143535d81e75c98a4214f1ea33da9173b11a8a3aa5d8fe90a88b6d",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/resid_out_layer3/10_32768/ae.pt",
+   "pickle_sha256": "e68260af587f9dc177b171747022c4c032ba44946fe51333e46558ed9690d2a7",
+   "submodule": "resid_3",
+   "safetensors": "resid_3.safetensors",
+   "safetensors_sha256": "7bb08be48059595bd57cc74af1977d0b3bcc4c31e60e99760bc4039eec655756",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/attn_out_layer4/10_32768/ae.pt",
+   "pickle_sha256": "383d130eeab522b47042444ddf22f9628be2138c92e1a6a0cdfb02f20105e5cc",
+   "submodule": "attn_4",
+   "safetensors": "attn_4.safetensors",
+   "safetensors_sha256": "516b7862e4f8d033ef23474d9cc1327aaec2ef721a4f26bb48358312245a5255",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/mlp_out_layer4/10_32768/ae.pt",
+   "pickle_sha256": "19a7e817cc801a980078b0598e39cc86a3ab057ca3b4e2059608465ca95230de",
+   "submodule": "mlp_4",
+   "safetensors": "mlp_4.safetensors",
+   "safetensors_sha256": "9fbf136515ca306ded7b931895970088c6e6b32a456d2c560e9a56c54ce53fd7",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/resid_out_layer4/10_32768/ae.pt",
+   "pickle_sha256": "0c78a5ec305f1654406372fcc6172c6f033001e031270eb8d3c75e6aec09c9dd",
+   "submodule": "resid_4",
+   "safetensors": "resid_4.safetensors",
+   "safetensors_sha256": "c2043d0b97158f9b5034f3feda7fe6446ccadf31e93cc67709f332f7d522658f",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/attn_out_layer5/10_32768/ae.pt",
+   "pickle_sha256": "2507a802ef9e166c05d77323eabd4147880f8d81f0d35ed9a142c751ae09d2ed",
+   "submodule": "attn_5",
+   "safetensors": "attn_5.safetensors",
+   "safetensors_sha256": "d690f25590904ebf8cb50155228df27fe4b1b69c7636545e45f756ec60dba0e3",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/mlp_out_layer5/10_32768/ae.pt",
+   "pickle_sha256": "2d702085c01dc40c583b05cc46bd2964af6b36c054020f65b1afb1f2780dc773",
+   "submodule": "mlp_5",
+   "safetensors": "mlp_5.safetensors",
+   "safetensors_sha256": "9a07df68ef9068a6c48cb09510fdfd411d726cbfcc80f1996f148d78c011c266",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/resid_out_layer5/10_32768/ae.pt",
+   "pickle_sha256": "ffb563fd95485a1cbb31a0b152827c1da9944bb0618ecab20cf91373f509ea9f",
+   "submodule": "resid_5",
+   "safetensors": "resid_5.safetensors",
+   "safetensors_sha256": "7d8b890471890f94d97fa7bf966745fc9dd9825b279f5ecb506897b534b8aaf9",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  },
+  {
+   "member": "dictionaries/pythia-70m-deduped/embed/10_32768/ae.pt",
+   "pickle_sha256": "ad00467ab48f3a1da2c350583688bc06759ebbb9ad77cd3e4dc210c2b5df835f",
+   "submodule": "embed",
+   "safetensors": "embed.safetensors",
+   "safetensors_sha256": "405078dcfe8d8a589d10c0e3eabc90d131e48974898046fd687dec87ef8a24d8",
+   "tensors": {
+    "bias": [
+     "torch.float32",
+     [
+      512
+     ]
+    ],
+    "encoder.weight": [
+     "torch.float32",
+     [
+      32768,
+      512
+     ]
+    ],
+    "encoder.bias": [
+     "torch.float32",
+     [
+      32768
+     ]
+    ],
+    "decoder.weight": [
+     "torch.float32",
+     [
+      512,
+      32768
+     ]
+    ]
+   },
+   "equal": true
+  }
+ ],
+ "all_equal": true
+}

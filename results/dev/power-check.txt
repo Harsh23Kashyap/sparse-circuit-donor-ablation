@@ -1,0 +1,4 @@
+simple_test pairs: 120; plural 50, singular 70
+n=40: paired MDE = 0.443 SD of per-pair differences (alpha 0.05 two-sided, power 0.8)
+n=60: paired MDE = 0.362 SD of per-pair differences (alpha 0.05 two-sided, power 0.8)
+n=120: paired MDE = 0.256 SD of per-pair differences (alpha 0.05 two-sided, power 0.8)

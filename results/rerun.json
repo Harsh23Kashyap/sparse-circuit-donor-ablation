@@ -1,0 +1,54 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment/.venv (uv.lock, no rebuild); python -B and PYTHONDONTWRITEBYTECODE=1; HF offline, fresh empty HOME, HF_HOME, TORCH_HOME and XDG_CACHE_HOME per call; minimal PATH",
+ "commands": [
+  "environment/.venv/bin/python -B src/donor_ablation.py --model_dir ../../cache/models/EleutherAI/pythia-70m-deduped@e93a9faa9c77e5d09219f6c868bfc7a1bd65593c --sae_dir ../../cache/models/saprmarks-pythia-70m-deduped-saes-st --nodes results/dev/nodes.safetensors --data results/extension/cohort.jsonl --threshold 0.009441 --start_layer 2 --seed 0 --out results/rerun/seed0-T0.009441.jsonl",
+  "environment/.venv/bin/python -B src/donor_ablation.py --model_dir ../../cache/models/EleutherAI/pythia-70m-deduped@e93a9faa9c77e5d09219f6c868bfc7a1bd65593c --sae_dir ../../cache/models/saprmarks-pythia-70m-deduped-saes-st --nodes results/dev/nodes.safetensors --data results/extension/cohort.jsonl --threshold 0.009441 --start_layer 2 --seed 1 --out results/rerun/seed1-T0.009441.jsonl",
+  "environment/.venv/bin/python -B src/donor_ablation.py --model_dir ../../cache/models/EleutherAI/pythia-70m-deduped@e93a9faa9c77e5d09219f6c868bfc7a1bd65593c --sae_dir ../../cache/models/saprmarks-pythia-70m-deduped-saes-st --nodes results/dev/nodes.safetensors --data results/extension/cohort.jsonl --threshold 0.009441 --start_layer 2 --seed 2 --out results/rerun/seed2-T0.009441.jsonl",
+  "environment/.venv/bin/python -B src/donor_ablation.py --model_dir ../../cache/models/EleutherAI/pythia-70m-deduped@e93a9faa9c77e5d09219f6c868bfc7a1bd65593c --sae_dir ../../cache/models/saprmarks-pythia-70m-deduped-saes-st --nodes results/dev/nodes.safetensors --data results/extension/cohort.jsonl --threshold 0.009441 --start_layer 2 --seed 3 --out results/rerun/seed3-T0.009441.jsonl",
+  "environment/.venv/bin/python -B src/donor_ablation.py --model_dir ../../cache/models/EleutherAI/pythia-70m-deduped@e93a9faa9c77e5d09219f6c868bfc7a1bd65593c --sae_dir ../../cache/models/saprmarks-pythia-70m-deduped-saes-st --nodes results/dev/nodes.safetensors --data results/extension/cohort.jsonl --threshold 0.009441 --start_layer 2 --seed 4 --out results/rerun/seed4-T0.009441.jsonl",
+  "environment/.venv/bin/python -B src/donor_ablation.py --model_dir ../../cache/models/EleutherAI/pythia-70m-deduped@e93a9faa9c77e5d09219f6c868bfc7a1bd65593c --sae_dir ../../cache/models/saprmarks-pythia-70m-deduped-saes-st --nodes results/dev/nodes.safetensors --data results/extension/cohort.jsonl --threshold 0.001778 --start_layer 2 --seed 0 --out results/rerun/seed0-T0.001778.jsonl",
+  "environment/.venv/bin/python -B src/donor_ablation.py --model_dir ../../cache/models/EleutherAI/pythia-70m-deduped@e93a9faa9c77e5d09219f6c868bfc7a1bd65593c --sae_dir ../../cache/models/saprmarks-pythia-70m-deduped-saes-st --nodes results/dev/nodes.safetensors --data results/extension/cohort.jsonl --threshold 0.001778 --start_layer 2 --seed 1 --out results/rerun/seed1-T0.001778.jsonl",
+  "environment/.venv/bin/python -B src/donor_ablation.py --model_dir ../../cache/models/EleutherAI/pythia-70m-deduped@e93a9faa9c77e5d09219f6c868bfc7a1bd65593c --sae_dir ../../cache/models/saprmarks-pythia-70m-deduped-saes-st --nodes results/dev/nodes.safetensors --data results/extension/cohort.jsonl --threshold 0.001778 --start_layer 2 --seed 2 --out results/rerun/seed2-T0.001778.jsonl",
+  "environment/.venv/bin/python -B src/donor_ablation.py --model_dir ../../cache/models/EleutherAI/pythia-70m-deduped@e93a9faa9c77e5d09219f6c868bfc7a1bd65593c --sae_dir ../../cache/models/saprmarks-pythia-70m-deduped-saes-st --nodes results/dev/nodes.safetensors --data results/extension/cohort.jsonl --threshold 0.001778 --start_layer 2 --seed 3 --out results/rerun/seed3-T0.001778.jsonl",
+  "environment/.venv/bin/python -B src/donor_ablation.py --model_dir ../../cache/models/EleutherAI/pythia-70m-deduped@e93a9faa9c77e5d09219f6c868bfc7a1bd65593c --sae_dir ../../cache/models/saprmarks-pythia-70m-deduped-saes-st --nodes results/dev/nodes.safetensors --data results/extension/cohort.jsonl --threshold 0.001778 --start_layer 2 --seed 4 --out results/rerun/seed4-T0.001778.jsonl"
+ ],
+ "output_dir": "results/rerun",
+ "compared": [
+  "T0.009441/seed0: full/empty_mean/mean/donor_same/donor_opposite per pair",
+  "T0.009441/seed1: full/empty_mean/mean/donor_same/donor_opposite per pair",
+  "T0.009441/seed2: full/empty_mean/mean/donor_same/donor_opposite per pair",
+  "T0.009441/seed3: full/empty_mean/mean/donor_same/donor_opposite per pair",
+  "T0.009441/seed4: full/empty_mean/mean/donor_same/donor_opposite per pair",
+  "mean gap at T0.009441",
+  "T0.001778/seed0: full/empty_mean/mean/donor_same/donor_opposite per pair",
+  "T0.001778/seed1: full/empty_mean/mean/donor_same/donor_opposite per pair",
+  "T0.001778/seed2: full/empty_mean/mean/donor_same/donor_opposite per pair",
+  "T0.001778/seed3: full/empty_mean/mean/donor_same/donor_opposite per pair",
+  "T0.001778/seed4: full/empty_mean/mean/donor_same/donor_opposite per pair",
+  "mean gap at T0.001778"
+ ],
+ "excluded_fields": [
+  "wall time (receipts and calls.json seconds)"
+ ],
+ "tolerances": {
+  "per_pair_metric_abs": 0.0001,
+  "mean_gap_abs": 0.005
+ },
+ "max_per_pair_abs_diff": 0.0,
+ "mean_gap": {
+  "300": {
+   "first": 0.25382939767558876,
+   "rerun": 0.25382939767558876,
+   "abs_diff": 0.0
+  },
+  "1000": {
+   "first": 0.09136454771106337,
+   "rerun": 0.09136454771106337,
+   "abs_diff": 0.0
+  }
+ },
+ "matched": true,
+ "differences": [],
+ "n_differences": 0
+}

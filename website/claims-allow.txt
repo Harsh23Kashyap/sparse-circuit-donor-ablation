@@ -1,0 +1,6 @@
+# Structural numbers: paper venue year, arXiv id, model name, figure number
+2025
+2403.19647
+70
+3
+4.0
