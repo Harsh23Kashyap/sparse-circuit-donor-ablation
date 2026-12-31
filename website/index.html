@@ -22,7 +22,7 @@
   <header class="masthead">
     <p class="kicker">An independent study of Sparse Feature Circuits (Marks, Rager, Michaud, Belinkov, Bau, Mueller, ICLR 2025)</p>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="opening" aria-labelledby="q">
       <div class="opening-text">
         <h1 id="q">What replaces the rest of a circuit?</h1>
@@ -77,7 +77,7 @@
       </section>
 
       <section class="block bench" id="bench" aria-labelledby="bench-h" tabindex="-1">
-        <h2 id="bench-h">Case bench: one test pair, three ablation sources</h2>
+        <h2 id="bench-h">Compare three ablations on a sentence pair</h2>
         <p class="note">Values for a single pair are in faithfulness units relative to the cohort: the arm's score minus the cohort's empty-circuit mean, divided by the cohort's full-minus-empty mean, averaged over five donor seeds. A pair with a strong preference can score above one.</p>
         <div class="controls">
           <label class="field">Test pair
@@ -111,7 +111,7 @@
         </div>
         <div class="exportrow">
           <button id="export" type="button" class="primary">Download this pair as JSON</button>
-          <p class="note">The file carries the data hash and claim ids. <code>tools/check_export.py</code> checks it against the bundled data.</p>
+          <p class="note">The download includes the data hash and claim IDs. The repository’s checker verifies it against the saved predictions.</p>
         </div>
       </section>
 

@@ -93,3 +93,15 @@ p, li, dd { hyphens: manual; }
 .fig { white-space: nowrap; }
 .results { max-width: 100%; }
 code { overflow-wrap: anywhere; }
+
+.controls #case-select {
+  display: block;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  contain: inline-size;
+  text-overflow: ellipsis;
+}
+.controls .field:has(#case-select) {
+  overflow: clip;
+  overflow-clip-margin: 6px;
+}

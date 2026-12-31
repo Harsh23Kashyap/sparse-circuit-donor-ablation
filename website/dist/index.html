@@ -7,8 +7,6 @@
   <meta name="color-scheme" content="light dark">
   <title>Sparse Feature Circuits: what the ablation values carry</title>
   <meta name="description" content="A local rerun of the faithfulness test from Sparse Feature Circuits on subject-verb agreement, and a test of what happens when the ablation values carry a grammatical number.">
-  <script type="module" crossorigin src="/sparse-circuit-donor-ablation/assets/main-DbWJMJaS.js"></script>
-  <link rel="stylesheet" crossorigin href="/sparse-circuit-donor-ablation/assets/main-DRYFuiE7.css">
 <style id="study-focus-visibility">
 @layer study-focus-visibility {
   :where(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
@@ -18,13 +16,15 @@
   }
 }
 </style>
+  <script type="module" crossorigin src="/sparse-circuit-donor-ablation/assets/main-DEdCLY50.js"></script>
+  <link rel="stylesheet" crossorigin href="/sparse-circuit-donor-ablation/assets/main-V39uNeQL.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <p class="kicker">An independent study of Sparse Feature Circuits (Marks, Rager, Michaud, Belinkov, Bau, Mueller, ICLR 2025)</p>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="opening" aria-labelledby="q">
       <div class="opening-text">
         <h1 id="q">What replaces the rest of a circuit?</h1>
@@ -79,7 +79,7 @@
       </section>
 
       <section class="block bench" id="bench" aria-labelledby="bench-h" tabindex="-1">
-        <h2 id="bench-h">Case bench: one test pair, three ablation sources</h2>
+        <h2 id="bench-h">Compare three ablations on a sentence pair</h2>
         <p class="note">Values for a single pair are in faithfulness units relative to the cohort: the arm's score minus the cohort's empty-circuit mean, divided by the cohort's full-minus-empty mean, averaged over five donor seeds. A pair with a strong preference can score above one.</p>
         <div class="controls">
           <label class="field">Test pair
@@ -113,7 +113,7 @@
         </div>
         <div class="exportrow">
           <button id="export" type="button" class="primary">Download this pair as JSON</button>
-          <p class="note">The file carries the data hash and claim ids. <code>tools/check_export.py</code> checks it against the bundled data.</p>
+          <p class="note">The download includes the data hash and claim IDs. The repository’s checker verifies it against the saved predictions.</p>
         </div>
       </section>
 
@@ -152,5 +152,6 @@
     <p>Built by Harsh Kashyap.</p>
     <p>An independent study of Sparse Feature Circuits (Marks et al., ICLR 2025); not affiliated with or endorsed by its authors.</p>
   </footer>
-<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/sparse-circuit-donor-ablation">Source and supplied research evidence</a></p></body>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/sparse-circuit-donor-ablation">Source and supplied research evidence</a></p>
+</body>
 </html>
